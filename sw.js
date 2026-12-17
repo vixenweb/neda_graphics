@@ -27,7 +27,7 @@ const PRECACHE_URLS = [
   './',
   './index.html',
   './style.css?v=4',
-  './main.js?v=6',
+  './main.js?v=8',
 ];
 
 self.addEventListener('install', (event) => {
